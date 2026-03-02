@@ -1,0 +1,20 @@
+# Python sistem önbellekleri
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exe dönüştürme (PyInstaller) sırasında oluşan geçici dosyalar
+build/
+dist/
+*.spec
+
+# Kullanıcıya özel ayar ve oyun ofset dosyaları (GitHub'a gitmemeli)
+offsets.json
+client_dll.json
+buttons.json
+oyt_config.json
+
+# Editör ve Log dosyaları
+.vscode/
+.idea/
+*.log
